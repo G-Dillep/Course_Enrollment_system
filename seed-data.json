@@ -1,0 +1,57 @@
+[
+  {
+    "id": "reg_001",
+    "fullName": "Alice Johnson",
+    "email": "alice.johnson@university.edu",
+    "institution": "State University",
+    "course": "Web Development Fundamentals",
+    "preferredStartDate": "2024-02-15",
+    "pollAnswer": "live",
+    "createdAt": "2024-01-15T10:30:00Z",
+    "customFields": {}
+  },
+  {
+    "id": "reg_002",
+    "fullName": "Bob Chen",
+    "email": "bob.chen@techcorp.com",
+    "institution": "Tech Corp",
+    "course": "Advanced React & TypeScript",
+    "preferredStartDate": "2024-03-01",
+    "pollAnswer": "self-paced",
+    "createdAt": "2024-01-16T14:20:00Z",
+    "customFields": {}
+  },
+  {
+    "id": "reg_003",
+    "fullName": "Carol Davis",
+    "email": "carol.davis@freelance.com",
+    "institution": "Freelancer",
+    "course": "UI/UX Design Principles",
+    "preferredStartDate": "2024-02-20",
+    "pollAnswer": "weekend",
+    "createdAt": "2024-01-17T09:15:00Z",
+    "customFields": {}
+  },
+  {
+    "id": "reg_004",
+    "fullName": "David Wilson",
+    "email": "david.wilson@startup.io",
+    "institution": "Innovation Startup",
+    "course": "Full-Stack JavaScript",
+    "preferredStartDate": "2024-03-10",
+    "pollAnswer": "live",
+    "createdAt": "2024-01-18T16:45:00Z",
+    "customFields": {}
+  },
+  {
+    "id": "reg_005",
+    "fullName": "Eva Martinez",
+    "email": "eva.martinez@college.edu",
+    "institution": "Community College",
+    "course": "Data Science with Python",
+    "preferredStartDate": "2024-02-25",
+    "pollAnswer": "self-paced",
+    "createdAt": "2024-01-19T11:30:00Z",
+    "customFields": {}
+  }
+]
